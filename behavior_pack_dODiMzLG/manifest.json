@@ -1,0 +1,39 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "JEI 风格配方查看器（网易版独立适配），行为包。",
+        "min_engine_version": [
+            1,
+            21,
+            0
+        ],
+        "name": "JEI简约版 - 行为包",
+        "uuid": "2d8800db-c3dd-44b9-9d5f-61f8448ce038",
+        "version": [
+            0,
+            1,
+            35
+        ]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "52356c63-f33a-4c77-bc60-24cf66681819",
+            "version": [
+                0,
+                1,
+                35
+            ]
+        }
+    ],
+    "dependencies": [
+        {
+            "uuid": "db6d2a01-a512-4195-9d53-610879acefe0",
+            "version": [
+                0,
+                1,
+                35
+            ]
+        }
+    ]
+}

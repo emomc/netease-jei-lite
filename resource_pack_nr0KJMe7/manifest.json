@@ -1,0 +1,29 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "JEI 风格配方查看器（网易版独立适配），资源包。",
+        "min_engine_version": [
+            1,
+            21,
+            0
+        ],
+        "name": "JEI简约版 - 资源包",
+        "uuid": "db6d2a01-a512-4195-9d53-610879acefe0",
+        "version": [
+            0,
+            1,
+            35
+        ]
+    },
+    "modules": [
+        {
+            "type": "resources",
+            "uuid": "2f112de7-f83a-49c0-91b7-f68ad3bba2f3",
+            "version": [
+                0,
+                1,
+                35
+            ]
+        }
+    ]
+}
